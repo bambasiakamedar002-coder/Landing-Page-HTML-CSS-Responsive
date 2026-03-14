@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+body{
+    margin: 40px 12%;
+    background-color: black;
+    height: 100vh;
+}
+/*top-page*/
+.top-page{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top-page h1{
+    color: white;
+}
+.top-page a{
+    text-decoration: none;
+    border: solid 2px #353FB8;
+    padding: 8px  25px;
+    color: #5753CB;
+    transition: 0.5s;
+    position: relative;
+    
+}
+.top-page a:hover:after{
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 50px;
+    height: 15px;
+    width: 15px;
+    background-color: #353FB8;
+    border: 2px solid  white;
+    border-radius: 50%;
+}
+.top-page a:hover:before{
+    content: "";
+    position: absolute;
+    right: 10px;
+    bottom: 50px;
+    height: 15px;
+    width: 15px;
+    background-color: #353FB8;
+    border: 2px solid  white;
+    border-radius: 50%;
+}
+.top-page a:hover{
+    background-color: #5753CB;
+    border: solid 2px   white;
+    color: white;
+    transform: rotate(10deg);
+}
+/*home page*/
+.home-right{
+    width: 50%;
+    
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    animation-delay: 1s;
+    animation: anime1 2s linear;
+}
+.home-right h1{
+    font-size: 40px;
+}
+.home{
+    margin-top: 150px;
+    display: flex;
+   
+}
+.p-home{
+    font-size: 10px;
+    color: #353FB8;
+}
+.btn-1{
+    padding: 8px  25px;
+    background-color: transparent;
+    color: #353FB8;
+    border: 2px solid  #5753CB;
+}
+.btn-1:hover{
+    cursor: pointer;
+}
+.btn-2:hover{
+    cursor: pointer;
+}
+.btn-2{
+    color: white;
+    padding: 8px  25px;
+    background-color: none;
+    background-color: #5753CB;
+    border: 2px solid  #5753CB;
+}
+.btn{
+    
+    width: 58%;
+    display: flex;
+    justify-content: space-between;
+}
+.home-left img{
+    position: absolute;
+    width: 450px;
+    right: 150px;
+    top: 150px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: 2s;
+}
+.home-left img:hover{
+    transform:rotateY(180deg) ;
+    cursor: pointer;
+}
+@keyframes anime1{
+    from{
+        transform: translateX(-600px);
+    }
+}
